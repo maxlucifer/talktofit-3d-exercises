@@ -1,0 +1,5 @@
+{
+  "name": "talktofit-demo",
+  "compatibility_date": "2026-12-26",
+  "assets": { "directory": "./web/dist" }
+}
